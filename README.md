@@ -8,7 +8,7 @@ Web Developer
 📌 Located in: United Kingdom :uk: <br>
 🗺️ Coming from: Greece :greece: <br>
 🔭 My latest project: [Life Goats](https://github.com/AnastasiaAdamoudi/LifeGoats) - a website for an outdoor community I've founded along with my lifelong friend Maria <br>
-🚀 Working at: [PIE Code](https://www.linkedin.com/company/pie-web-ltd/)
+🚀 Latest role: [PIE Code](https://www.linkedin.com/company/pie-web-ltd/)
 <br>
 ⚡ Fun fact: I had my first coding class in my last year of highschool and it was in a greek psedo-code algorithmic language! <br>
 🌐 How to reach me:
